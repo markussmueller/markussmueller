@@ -1,0 +1,23 @@
+# Hello, I'm Markus 👋
+
+**📍 Zürich | 👨‍💻 Founder of Fidelity Studio | 🚀 Tech and space enthusiast**
+
+At [Fidelity Studio](https://www.fidelitystudio.ch) our small team crafts websites and apps for our lovely clients. They're friends and partners in crime, and together we come up with ideas and keep taking them further.
+
+Booking an appointment, finding an opening time or ordering a product should never feel like a fight. We like making it delightful and fun, not just functional. We'll never meet most of the people who use what we make, but we'd like each of them to come away thinking somebody gave a shit.
+
+## Things you might find useful
+
+- [claude-answer-buttons](https://github.com/markussmueller/claude-answer-buttons): answer buttons under Claude Code replies, so you can answer a question or pick an option with one tap
+- ShutEye (soon): switch off or dim the front status light of a Mac Studio or Mac mini
+- TuneBar (soon): a menu bar app that saves the song playing in Apple Music to your playlists
+
+If you run into any trouble, email me or open an issue on the repo. Happy to chat and help, any time.
+
+## When I'm not doing any of that
+
+- Cooking 👨‍🍳
+- Concerts, and whatever party comes after
+- Flying drones
+- Working out
+- Learning something new, always
