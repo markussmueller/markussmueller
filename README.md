@@ -17,7 +17,7 @@ If you run into any trouble, email me or open an issue on the repo. Happy to cha
 ## When I'm not doing any of that
 
 - Cooking 👨‍🍳
-- Concerts, and whatever party comes after
+- Concerts and festivals
 - Flying drones
 - Working out
 - Learning something new, always
