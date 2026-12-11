@@ -9,7 +9,7 @@ Booking an appointment, finding an opening time or ordering a product should nev
 ## Things you might find useful
 
 - [claude-answer-buttons-mod](https://github.com/markussmueller/claude-answer-buttons-mod): answer buttons under Claude Code replies, so you can answer a question or pick an option with one tap
-- ShutEye (soon): switch off or dim the front status light of a Mac Studio or Mac mini
+- [ShutEye](https://github.com/markussmueller/shuteye): switch off or dim the front status light of a Mac Studio or Mac mini
 - [TuneBar](https://github.com/markussmueller/tunebar): a menu bar app that saves the song playing in Apple Music to your playlists
 
 If you run into any trouble, email me or open an issue on the repo. Happy to chat and help, any time.
